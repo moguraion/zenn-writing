@@ -1,0 +1,21 @@
+{
+    "name": "zenn-writing",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "Github.copilot",
+                "Github.copilot-chat",
+                "zenn.zenn-preview",
+                "yzhang.markdown-all-in-one",
+                "DavidAnson.vscode-markdownlint",
+                "3w36zj6.textlint",
+                "esbenp.prettier-vscode"
+            ]
+        }
+    },
+    "postCreateCommand": "zenn init"
+}
